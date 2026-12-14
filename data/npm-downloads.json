@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T17:54:02+00:00",
-  "cutoffDate": "2026-12-12",
+  "updatedAt": "2026-12-14T19:28:30+00:00",
+  "cutoffDate": "2026-12-13",
   "source": "https://api.npmjs.org/downloads/range/",
-  "knownTotal": 8915,
-  "knownOrganicEstimate": 3433,
+  "knownTotal": 8966,
+  "knownOrganicEstimate": 3480,
   "complete": true,
   "packages": [
     {
@@ -785,20 +785,24 @@
         {
           "downloads": 3,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 9,
+          "day": "2026-12-13"
         }
       ],
-      "total": 351,
+      "total": 360,
       "organic": {
-        "estimatedOrganic": 275,
+        "estimatedOrganic": 284,
         "releaseSpikeExcluded": 76,
-        "quietDayMedian": 1,
+        "quietDayMedian": 1.0,
         "releaseWindowDays": [
           "2026-06-03",
           "2026-06-04"
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-06-03:2026-12-12/%40liushiyumathxjtu%2Fminimax-statusline"
+        "https://api.npmjs.org/downloads/range/2026-06-03:2026-12-13/%40liushiyumathxjtu%2Fminimax-statusline"
       ]
     },
     {
@@ -1168,13 +1172,17 @@
         {
           "downloads": 5,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 1,
+          "day": "2026-12-13"
         }
       ],
-      "total": 1004,
+      "total": 1005,
       "organic": {
-        "estimatedOrganic": 319,
+        "estimatedOrganic": 320,
         "releaseSpikeExcluded": 685,
-        "quietDayMedian": 3.0,
+        "quietDayMedian": 3,
         "releaseWindowDays": [
           "2026-09-14",
           "2026-09-15",
@@ -1183,7 +1191,7 @@
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-09-14:2026-12-12/%40nyn5255%2Ftelemetry"
+        "https://api.npmjs.org/downloads/range/2026-09-14:2026-12-13/%40nyn5255%2Ftelemetry"
       ]
     },
     {
@@ -1325,20 +1333,24 @@
         {
           "downloads": 18,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 13,
+          "day": "2026-12-13"
         }
       ],
-      "total": 1017,
+      "total": 1030,
       "organic": {
-        "estimatedOrganic": 515,
+        "estimatedOrganic": 528,
         "releaseSpikeExcluded": 502,
-        "quietDayMedian": 16,
+        "quietDayMedian": 16.0,
         "releaseWindowDays": [
           "2026-11-10",
           "2026-11-11"
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-11-10:2026-12-12/dsh-sidebar-history"
+        "https://api.npmjs.org/downloads/range/2026-11-10:2026-12-13/dsh-sidebar-history"
       ]
     },
     {
@@ -1788,20 +1800,24 @@
         {
           "downloads": 2,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 3,
+          "day": "2026-12-13"
         }
       ],
-      "total": 311,
+      "total": 314,
       "organic": {
-        "estimatedOrganic": 197,
+        "estimatedOrganic": 200,
         "releaseSpikeExcluded": 114,
-        "quietDayMedian": 1.0,
+        "quietDayMedian": 1,
         "releaseWindowDays": [
           "2026-08-25",
           "2026-08-26"
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-08-25:2026-12-12/lan-artifacts-pi"
+        "https://api.npmjs.org/downloads/range/2026-08-25:2026-12-13/lan-artifacts-pi"
       ]
     },
     {
@@ -2211,13 +2227,17 @@
         {
           "downloads": 13,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 3,
+          "day": "2026-12-13"
         }
       ],
-      "total": 2349,
+      "total": 2352,
       "organic": {
-        "estimatedOrganic": 620,
-        "releaseSpikeExcluded": 1729,
-        "quietDayMedian": 4.5,
+        "estimatedOrganic": 619,
+        "releaseSpikeExcluded": 1733,
+        "quietDayMedian": 4,
         "releaseWindowDays": [
           "2026-09-04",
           "2026-09-05",
@@ -2230,7 +2250,7 @@
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-09-04:2026-12-12/pi-debug-mode"
+        "https://api.npmjs.org/downloads/range/2026-09-04:2026-12-13/pi-debug-mode"
       ]
     },
     {
@@ -2628,13 +2648,17 @@
         {
           "downloads": 10,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 9,
+          "day": "2026-12-13"
         }
       ],
-      "total": 1604,
+      "total": 1613,
       "organic": {
-        "estimatedOrganic": 454,
+        "estimatedOrganic": 463,
         "releaseSpikeExcluded": 1150,
-        "quietDayMedian": 3.0,
+        "quietDayMedian": 3,
         "releaseWindowDays": [
           "2026-09-07",
           "2026-09-08",
@@ -2648,7 +2672,7 @@
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-09-07:2026-12-12/pi-design-mode"
+        "https://api.npmjs.org/downloads/range/2026-09-07:2026-12-13/pi-design-mode"
       ]
     },
     {
@@ -3066,13 +3090,17 @@
         {
           "downloads": 5,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 4,
+          "day": "2026-12-13"
         }
       ],
-      "total": 630,
+      "total": 634,
       "organic": {
-        "estimatedOrganic": 363,
+        "estimatedOrganic": 367,
         "releaseSpikeExcluded": 267,
-        "quietDayMedian": 3.0,
+        "quietDayMedian": 3,
         "releaseWindowDays": [
           "2026-09-02",
           "2026-09-03",
@@ -3081,7 +3109,7 @@
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-09-02:2026-12-12/pi-qoder-account-provider"
+        "https://api.npmjs.org/downloads/range/2026-09-02:2026-12-13/pi-qoder-account-provider"
       ]
     },
     {
@@ -3507,20 +3535,24 @@
         {
           "downloads": 2,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 1,
+          "day": "2026-12-13"
         }
       ],
-      "total": 299,
+      "total": 300,
       "organic": {
-        "estimatedOrganic": 157,
+        "estimatedOrganic": 158,
         "releaseSpikeExcluded": 142,
-        "quietDayMedian": 1.0,
+        "quietDayMedian": 1,
         "releaseWindowDays": [
           "2026-08-31",
           "2026-09-01"
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-08-31:2026-12-12/pi-strict-ask-mode"
+        "https://api.npmjs.org/downloads/range/2026-08-31:2026-12-13/pi-strict-ask-mode"
       ]
     },
     {
@@ -3986,13 +4018,17 @@
         {
           "downloads": 7,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 6,
+          "day": "2026-12-13"
         }
       ],
-      "total": 1016,
+      "total": 1022,
       "organic": {
-        "estimatedOrganic": 368,
+        "estimatedOrganic": 374,
         "releaseSpikeExcluded": 648,
-        "quietDayMedian": 2.0,
+        "quietDayMedian": 2,
         "releaseWindowDays": [
           "2026-08-21",
           "2026-08-22",
@@ -4001,7 +4037,7 @@
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-08-21:2026-12-12/pi-subtask"
+        "https://api.npmjs.org/downloads/range/2026-08-21:2026-12-13/pi-subtask"
       ]
     },
     {
@@ -4431,20 +4467,24 @@
         {
           "downloads": 2,
           "day": "2026-12-12"
+        },
+        {
+          "downloads": 2,
+          "day": "2026-12-13"
         }
       ],
-      "total": 334,
+      "total": 336,
       "organic": {
-        "estimatedOrganic": 165,
+        "estimatedOrganic": 167,
         "releaseSpikeExcluded": 169,
-        "quietDayMedian": 1,
+        "quietDayMedian": 1.0,
         "releaseWindowDays": [
           "2026-08-30",
           "2026-08-31"
         ]
       },
       "sourceUrls": [
-        "https://api.npmjs.org/downloads/range/2026-08-30:2026-12-12/pi-voice-mode"
+        "https://api.npmjs.org/downloads/range/2026-08-30:2026-12-13/pi-voice-mode"
       ]
     }
   ]
